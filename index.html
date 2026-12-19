@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Глянец – детейлинг-студия в Екатеринбурге | Учебный прототип</title>
+  <meta name="description" content="Учебный демо-прототип сайта детейлинг-студии: услуги и цены, калькулятор стоимости по классу авто, онлайн-запись (демо), фото работ. Данные вымышленные.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0c0d0f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0d0f'/%3E%3Cpath d='M32 10l6 16 16 6-16 6-6 16-6-16-16-6 16-6z' fill='%23d3dae1'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#services">Перейти к услугам</a>
+
+  <div class="demo-strip" role="note">
+    <div class="wrap demo-strip__inner">
+      <span class="demo-strip__dot" aria-hidden="true"></span>
+      <span>Учебный прототип · студия «Глянец» и цены вымышлены · заявки не отправляются</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="wrap site-header__inner">
+      <a class="logo" href="#top" aria-label="Глянец – на главную">
+        <svg class="logo__mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2l3.4 9.2L29 14.6l-9.6 3.4L16 27.2l-3.4-9.2L3 14.6l9.6-3.4z" fill="currentColor"/>
+          <circle cx="25.5" cy="6.5" r="2" fill="currentColor" opacity=".55"/>
+        </svg>
+        <span class="logo__text">
+          <strong>ГЛЯНЕЦ</strong>
+          <small>детейлинг-студия</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
+        <a href="#services">Услуги и цены</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#gallery">Работы</a>
+        <a href="#process">Как проходит</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+        <div class="main-nav__mobile-only">
+          <a class="nav-phone" href="tel:+79000000000">+7 (900) 000-00-00 <span>демо-номер</span></a>
+          <button class="btn btn--primary js-book" type="button">Записаться онлайн</button>
+        </div>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-phone" href="tel:+79000000000" aria-label="Позвонить (демо-номер)">
+          <span>+7 (900) 000-00-00</span>
+          <small>демо-номер</small>
+        </a>
+        <button class="btn btn--primary btn--header js-book" type="button">Записаться</button>
+        <button class="burger" type="button" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Детейлинг-студия · Екатеринбург · <span>демо</span></p>
+          <h1 id="heroTitle">Детейлинг в Екатеринбурге: кузов и салон <span class="accent">как из шоурума</span></h1>
+          <p class="hero__lead">Онлайн-запись, расчёт стоимости по классу автомобиля и фотоотчёт до и после. Этот сайт – учебный прототип: студия, цены и контакты вымышлены.</p>
+          <div class="hero__actions">
+            <button class="btn btn--primary btn--lg js-book" type="button">Записаться онлайн</button>
+            <a class="btn btn--ghost btn--lg" href="#calculator">Рассчитать стоимость</a>
+          </div>
+          <ul class="hero__points" aria-label="Что умеет сайт">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              Онлайн-запись 24/7
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 8h8M8 12h8M8 16h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              Расчёт по классу авто
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="1.6" fill="currentColor"/><path d="M4.5 17l5-4.5 3.5 3 2.5-2.2L19.5 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              Фото до и после
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__media">
+          <figure class="hero-card">
+            <img src="assets/hero.webp" width="1600" height="1060" alt="Мастер полирует кузов тёмного автомобиля полировальной машинкой (демо-фото Pexels)" fetchpriority="high">
+            <figcaption class="hero-card__tag">Демо-фото · Pexels</figcaption>
+            <div class="hero-card__note">
+              <span class="pulse" aria-hidden="true"></span>
+              <div>
+                <strong>Онлайн-запись открыта</strong>
+                <small>демо-режим: выберите услугу, дату и время</small>
+              </div>
+            </div>
+          </figure>
+          <div class="hero-badge" aria-hidden="true">
+            <span>01</span>
+            <p>Запись<br>без звонка</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust" aria-label="Коротко о студии">
+      <div class="wrap trust__grid">
+        <div class="trust__item">
+          <span class="trust__num">01</span>
+          <div><strong>Понятная цена</strong><p>Калькулятор показывает диапазон до звонка, точная сумма – после осмотра.</p></div>
+        </div>
+        <div class="trust__item">
+          <span class="trust__num">02</span>
+          <div><strong>Своё время</strong><p>Выбираете удобную дату и интервал в онлайн-записи, без переписки.</p></div>
+        </div>
+        <div class="trust__item">
+          <span class="trust__num">03</span>
+          <div><strong>Отчёт о работе</strong><p>После детейлинга присылаем фото кузова и салона: видно, что сделано.</p></div>
+        </div>
+        <div class="trust__item">
+          <span class="trust__num">04</span>
+          <div><strong>Уход после</strong><p>Подсказываем, как поддерживать покрытие и что делать в первые дни.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services" aria-labelledby="servicesTitle">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Услуги и цены</p>
+            <h2 id="servicesTitle">Что делаем и сколько стоит</h2>
+          </div>
+          <p class="section__lead">Базовые цены указаны для седана или хэтчбека. Для кроссоверов и крупных автомобилей действует коэффициент класса – его учтёт калькулятор.</p>
+        </div>
+
+        <div class="services-grid" id="priceGrid" aria-live="polite"><!-- карточки услуг собирает app.js --></div>
+
+        <div class="services-note">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v6M12 7.5v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <p>Цены в прототипе – пример. Нажмите «Учебный режим» внизу слева, чтобы изменить базовые цены и увидеть, как они сразу обновляются в карточках, калькуляторе и форме записи.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="section section--calc" id="calculator" aria-labelledby="calcTitle">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Калькулятор</p>
+            <h2 id="calcTitle">Оценка стоимости по классу автомобиля</h2>
+          </div>
+          <p class="section__lead">Отметьте услуги и выберите класс авто. Покажем ориентировочный диапазон и объясним, из чего он сложился.</p>
+        </div>
+
+        <div class="calc">
+          <div class="calc__panel">
+            <div class="calc__block">
+              <div class="calc__label"><span class="calc__step">1</span> Класс автомобиля</div>
+              <div class="seg seg--wrap" id="calcClasses" role="radiogroup" aria-label="Класс автомобиля"><!-- app.js --></div>
+            </div>
+
+            <div class="calc__block">
+              <div class="calc__label"><span class="calc__step">2</span> Услуги</div>
+              <div class="calc__services" id="calcServices"><!-- app.js --></div>
+            </div>
+
+            <p class="calc__hint">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 4.4-3.2 7.6-8 9-4.8-1.4-8-4.6-8-9V7l8-4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Расчёт ориентировочный: состояние кузова и салона может изменить объём работ. Точную стоимость мастер подтверждает после осмотра.
+            </p>
+          </div>
+
+          <aside class="calc-result" id="calcResult" aria-live="polite"><!-- app.js --></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY + BEFORE/AFTER -->
+    <section class="section" id="gallery" aria-labelledby="galleryTitle">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Работы</p>
+            <h2 id="galleryTitle">Кузов и салон: результат крупным планом</h2>
+          </div>
+          <p class="section__lead">В учебном прототипе – демонстрационные фото с Pexels и учебный слайдер «до/после». В реальном проекте здесь будут фото работ заказчика.</p>
+        </div>
+
+        <div class="compare" id="compare">
+          <div class="compare__stage" style="--pos: 52%;">
+            <img class="compare__img compare__after" src="assets/compare-interior.webp" width="1400" height="934" alt="Салон автомобиля после химчистки – демо-фото Pexels" loading="lazy">
+            <div class="compare__before" aria-hidden="true">
+              <img class="compare__img" src="assets/compare-interior.webp" width="1400" height="934" alt="" loading="lazy">
+            </div>
+            <span class="compare__label compare__label--before">До</span>
+            <span class="compare__label compare__label--after">После</span>
+            <div class="compare__handle" aria-hidden="true">
+              <span>
+                <svg width="18" height="18" viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <input class="compare__range" id="compareRange" type="range" min="0" max="100" value="52" aria-label="Сравнить: до и после (учебная демонстрация)">
+          </div>
+          <div class="compare__caption">
+            <div>
+              <strong>Слайдер «до / после»</strong>
+              <span>Потяните ползунок влево или вправо</span>
+            </div>
+            <p>Учебная демонстрация механики: «до» – затемнённая копия того же снимка. В реальном проекте сюда ставят два разных фото, сделанных с одного ракурса.</p>
+          </div>
+        </div>
+
+        <div class="gallery-bar">
+          <div class="tabs tabs--chips" id="galleryFilters" role="group" aria-label="Фильтр работ по услугам">
+            <button class="chip-btn is-active" type="button" aria-pressed="true" data-filter="all">Все</button>
+            <button class="chip-btn" type="button" aria-pressed="false" data-filter="polish">Полировка</button>
+            <button class="chip-btn" type="button" aria-pressed="false" data-filter="interior">Химчистка</button>
+            <button class="chip-btn" type="button" aria-pressed="false" data-filter="wash">Мойка</button>
+          </div>
+          <span class="gallery-bar__note">4 демо-фото · Pexels</span>
+        </div>
+
+        <div class="gallery" id="galleryGrid">
+          <figure class="work" data-cat="polish">
+            <div class="work__img"><img src="assets/work-polish.webp" width="1000" height="667" alt="Полировка кузова тёмного автомобиля – демо-фото Pexels" loading="lazy"></div>
+            <figcaption>
+              <span class="work__tag">Полировка</span>
+              <strong>Возвращаем глубину цвета</strong>
+              <small>Демо-фото · Pexels</small>
+            </figcaption>
+          </figure>
+          <figure class="work" data-cat="interior">
+            <div class="work__img"><img src="assets/work-interior.webp" width="1000" height="1500" alt="Химчистка салона автомобиля – демо-фото Pexels" loading="lazy"></div>
+            <figcaption>
+              <span class="work__tag">Химчистка</span>
+              <strong>Салон после глубокой чистки</strong>
+              <small>Демо-фото · Pexels</small>
+            </figcaption>
+          </figure>
+          <figure class="work" data-cat="interior">
+            <div class="work__img"><img src="assets/work-vacuum.webp" width="1000" height="667" alt="Мастер пылесосит салон автомобиля – демо-фото Pexels" loading="lazy"></div>
+            <figcaption>
+              <span class="work__tag">Химчистка</span>
+              <strong>Ковры, сиденья и пластик</strong>
+              <small>Демо-фото · Pexels</small>
+            </figcaption>
+          </figure>
+          <figure class="work" data-cat="wash">
+            <div class="work__img"><img src="assets/work-wash.webp" width="1000" height="1500" alt="Автомобиль в пене во время детейлинг-мойки – демо-фото Pexels" loading="lazy"></div>
+            <figcaption>
+              <span class="work__tag">Мойка</span>
+              <strong>Аккуратная ручная мойка</strong>
+              <small>Демо-фото · Pexels</small>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section section--process" id="process" aria-labelledby="processTitle">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Как проходит работа</p>
+            <h2 id="processTitle">От записи до выдачи – четыре шага</h2>
+          </div>
+          <p class="section__lead">Так выглядит типовой путь клиента в детейлинг-студии. В реальном проекте часть шагов автоматизируют через сервис записи и уведомления.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num">01</span>
+            <h3>Онлайн-запись</h3>
+            <p>Клиент выбирает услугу, дату и свободное время. В демо – учебная форма, в реальном проекте – виджет Yclients или Dikidi.</p>
+            <span class="step__meta">Сайт · виджет записи</span>
+          </li>
+          <li class="step">
+            <span class="step__num">02</span>
+            <h3>Осмотр и согласование</h3>
+            <p>Мастер смотрит автомобиль, подтверждает объём работ и итоговую стоимость. Клиент согласует список до начала работ.</p>
+            <span class="step__meta">Связь · Telegram / звонок</span>
+          </li>
+          <li class="step">
+            <span class="step__num">03</span>
+            <h3>Работы в боксе</h3>
+            <p>Мойка, химчистка, полировка или нанесение покрытия по согласованному списку. Сроки зависят от выбранных услуг.</p>
+            <span class="step__meta">Бокс студии</span>
+          </li>
+          <li class="step">
+            <span class="step__num">04</span>
+            <h3>Фотоотчёт и выдача</h3>
+            <p>Клиент получает фото кузова и салона, короткую памятку по уходу и рекомендации, когда приехать в следующий раз.</p>
+            <span class="step__meta">E-mail · Telegram</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="wrap faq-wrap">
+        <div class="section__head section__head--stack">
+          <div>
+            <p class="eyebrow">Частые вопросы</p>
+            <h2 id="faqTitle">Коротко о том, что важно знать до записи</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq" open>
+            <summary>От чего зависит стоимость детейлинга?</summary>
+            <div class="faq__answer"><p>От класса автомобиля и выбранных услуг: для кроссовера или крупного внедорожника требуется больше времени и расходников. Калькулятор показывает ориентировочный диапазон, а точную стоимость мастер подтверждает после осмотра.</p></div>
+          </details>
+          <details class="faq">
+            <summary>Как работает онлайн-запись?</summary>
+            <div class="faq__answer"><p>В реальном проекте на сайте подключается виджет Yclients или Dikidi: он показывает свободные окна студии, и клиент записывается без звонка. В этом прототипе форма учебная – данные никуда не отправляются, а расписание показано для примера.</p></div>
+          </details>
+          <details class="faq">
+            <summary>Кто будет менять цены и услуги после запуска?</summary>
+            <div class="faq__answer"><p>Сотрудник студии – через удобную админку, без программиста. Цены хранятся в одном месте (например, в коллекции Tilda или в сервисе записи), а страницы и калькулятор берут значения оттуда. Попробуйте «Учебный режим» → «Цены»: там показан этот принцип.</p></div>
+          </details>
+          <details class="faq">
+            <summary>Можно ли записаться на конкретное время?</summary>
+            <div class="faq__answer"><p>Да: сервис записи показывает реальные свободные окна с учётом графика мастеров и длительности услуги. Если окно занято, оно не предложится клиенту.</p></div>
+          </details>
+          <details class="faq">
+            <summary>Какие ещё блоки нужны сайту в реальном проекте?</summary>
+            <div class="faq__answer"><p>Обычно это карта и контакты, отзывы с Яндекс.Карт, политика обработки персональных данных с чекбоксом согласия, цели в Яндекс.Метрике, уведомления о заявках в Telegram или на почту, а при необходимости – CRM. Полный список зависит от задач студии.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section section--contacts" id="contacts" aria-labelledby="contactsTitle">
+      <div class="wrap">
+        <div class="contact-card">
+          <div class="contact-card__copy">
+            <p class="eyebrow">Запись и контакты</p>
+            <h2 id="contactsTitle">Запишитесь онлайн или позвоните</h2>
+            <p>Выберите услугу, дату и время в форме записи. В демо-версии заявка не отправляется – это безопасная учебная форма.</p>
+            <div class="contact-card__actions">
+              <button class="btn btn--primary btn--lg js-book" type="button">Записаться онлайн</button>
+              <a class="btn btn--ghost btn--lg" href="tel:+79000000000">+7 (900) 000-00-00</a>
+            </div>
+          </div>
+          <dl class="contact-info">
+            <div>
+              <dt>Адрес</dt>
+              <dd>г. Екатеринбург, ул. Демонстрационная, 1<br><span>учебный адрес</span></dd>
+            </div>
+            <div>
+              <dt>Часы работы</dt>
+              <dd>Ежедневно 10:00–21:00<br><span>по записи</span></dd>
+            </div>
+            <div>
+              <dt>Связь</dt>
+              <dd><a href="tel:+79000000000">+7 (900) 000-00-00</a><br><span>демо-номер</span></dd>
+            </div>
+            <div>
+              <dt>Оплата</dt>
+              <dd>В демо не подключена<br><span>обсуждается на реальном проекте</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__top">
+      <div class="site-footer__brand">
+        <a class="logo" href="#top" aria-label="Глянец – наверх">
+          <svg class="logo__mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2l3.4 9.2L29 14.6l-9.6 3.4L16 27.2l-3.4-9.2L3 14.6l9.6-3.4z" fill="currentColor"/></svg>
+          <span class="logo__text"><strong>ГЛЯНЕЦ</strong><small>детейлинг-студия</small></span>
+        </a>
+        <p>Учебный демо-прототип сайта детейлинг-студии. Сделан, чтобы разобрать устройство сложного заказа: калькулятор, онлайн-запись, галерея работ и редактирование цен.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Навигация в подвале">
+        <span>Разделы</span>
+        <a href="#services">Услуги и цены</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#gallery">Работы</a>
+        <a href="#process">Как проходит</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <div class="site-footer__nav">
+        <span>Учебный режим</span>
+        <button class="link-btn js-open-study" type="button">Как устроен прототип</button>
+        <button class="link-btn js-open-study-prices" type="button">Редактор цен (демо)</button>
+        <span class="site-footer__muted">Данные не отправляются</span>
+      </div>
+    </div>
+    <div class="wrap site-footer__bottom">
+      <p>© 2026 · Учебный прототип · студия «Глянец» вымышлена</p>
+      <p>Демо-фото: Pexels (ID 5233259, 14615262, 6873103, 6873119, 29909578, 5693659)</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING STUDY BUTTON -->
+  <button class="study-fab js-open-study" type="button" aria-label="Открыть учебный режим: как устроен прототип">
+    <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5v-15z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 8h8M8 11.5h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+    <span>Учебный режим</span>
+  </button>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="bmTitle" tabindex="-1">
+      <div class="modal__head">
+        <div>
+          <span class="chip chip--warn">Учебная форма · данные никуда не отправляются</span>
+          <h2 id="bmTitle">Онлайн-запись <span>демо</span></h2>
+        </div>
+        <button class="icon-btn" type="button" data-close-modal aria-label="Закрыть окно записи">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <ol class="bm-steps" id="bmProgress" aria-label="Шаги записи">
+        <li class="is-active" data-step-dot="1"><span>1</span><em>Услуги</em></li>
+        <li data-step-dot="2"><span>2</span><em>Время</em></li>
+        <li data-step-dot="3"><span>3</span><em>Контакты</em></li>
+      </ol>
+
+      <div class="bm-body">
+        <!-- STEP 1 -->
+        <section class="bm-step" data-step="1" aria-label="Шаг 1: услуги и класс авто">
+          <h3 class="bm-step__title">Что будем делать?</h3>
+          <div class="bm-options" id="bmServiceList"><!-- app.js --></div>
+          <h3 class="bm-step__title bm-step__title--sub">Класс автомобиля</h3>
+          <div class="seg seg--wrap" id="bmClassList" role="radiogroup" aria-label="Класс автомобиля для записи"><!-- app.js --></div>
+          <div class="bm-estimate" id="bmEstimate" aria-live="polite"><!-- app.js --></div>
+          <div class="bm-nav">
+            <span></span>
+            <button class="btn btn--primary" type="button" id="bmNext1">Выбрать время</button>
+          </div>
+        </section>
+
+        <!-- STEP 2 -->
+        <section class="bm-step" data-step="2" aria-label="Шаг 2: дата и время" hidden>
+          <h3 class="bm-step__title">Выберите дату</h3>
+          <div class="date-row" id="bmDates"><!-- app.js --></div>
+          <h3 class="bm-step__title bm-step__title--sub">Свободное время <small>демо-расписание</small></h3>
+          <div class="time-grid" id="bmTimes"><!-- app.js --></div>
+          <p class="bm-note">В реальном проекте окна берутся из сервиса записи (Yclients или Dikidi) с учётом графика мастеров. Занятые слоты выбрать нельзя.</p>
+          <div class="bm-nav">
+            <button class="btn btn--ghost" type="button" id="bmBack2">Назад</button>
+            <button class="btn btn--primary" type="button" id="bmNext2">К контактам</button>
+          </div>
+        </section>
+
+        <!-- STEP 3 -->
+        <section class="bm-step" data-step="3" aria-label="Шаг 3: контакты" hidden>
+          <div class="bm-summary" id="bmSummary"><!-- app.js --></div>
+          <h3 class="bm-step__title bm-step__title--sub">Куда записать?</h3>
+          <div class="field">
+            <label for="bmName">Имя</label>
+            <input id="bmName" name="name" type="text" autocomplete="name" placeholder="Например, Алексей" maxlength="60">
+            <p class="field__error" id="bmNameErr" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="bmPhone">Телефон</label>
+            <input id="bmPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (900) 000-00-00" maxlength="18">
+            <p class="field__error" id="bmPhoneErr" role="alert" hidden></p>
+          </div>
+          <label class="checkbox checkbox--consent">
+            <input id="bmConsent" type="checkbox">
+            <span>Согласен на обработку персональных данных. <small>В учебном прототипе данные никуда не отправляются и не сохраняются.</small></span>
+          </label>
+          <p class="field__error" id="bmConsentErr" role="alert" hidden></p>
+          <div class="bm-nav">
+            <button class="btn btn--ghost" type="button" id="bmBack3">Назад</button>
+            <button class="btn btn--primary" type="button" id="bmSubmit">Отправить заявку (демо)</button>
+          </div>
+        </section>
+
+        <!-- STEP 4 -->
+        <section class="bm-step bm-step--done" data-step="4" aria-label="Заявка собрана" hidden>
+          <div class="done-icon" aria-hidden="true">
+            <svg width="34" height="34" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Заявка собрана – но не отправлена</h3>
+          <p class="bm-done-text">Это учебный прототип. Данные остались только на этом экране и никуда не ушли. В реальном проекте запись попала бы в Yclients или Dikidi, а администратору пришло бы уведомление в Telegram или на почту.</p>
+          <div class="bm-summary bm-summary--done" id="bmDoneSummary"><!-- app.js --></div>
+          <div class="bm-nav bm-nav--center">
+            <button class="btn btn--primary" type="button" data-close-modal>Готово</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDY DRAWER -->
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="drawer" id="studyDrawer" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer__head">
+      <div>
+        <span class="chip">Только для обучения</span>
+        <h2 id="drawerTitle">Учебный режим</h2>
+      </div>
+      <button class="icon-btn" type="button" id="drawerClose" aria-label="Закрыть учебный режим">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Разделы учебного режима">
+      <button class="tab is-active" type="button" role="tab" id="tabHowto" aria-selected="true" aria-controls="panelHowto" data-tab="howto">Как устроено</button>
+      <button class="tab" type="button" role="tab" id="tabPrices" aria-selected="false" aria-controls="panelPrices" data-tab="prices">Цены (демо)</button>
+    </div>
+
+    <div class="drawer__body">
+      <section class="tab-panel" id="panelHowto" role="tabpanel" aria-labelledby="tabHowto" data-panel="howto">
+        <h3>Схема модулей</h3>
+        <div class="arch" role="img" aria-label="Схема: клиент открывает страницы Tilda, калькулятор ведёт в форму записи, кнопка записи открывает виджет Yclients или Dikidi, заявки уходят в Telegram, e-mail или CRM">
+          <div class="arch__col">
+            <span class="arch__label">Клиент</span>
+            <div class="arch__node">Телефон или компьютер</div>
+          </div>
+          <div class="arch__arrow" aria-hidden="true">→</div>
+          <div class="arch__col">
+            <span class="arch__label">Сайт · Tilda</span>
+            <div class="arch__node">Страницы и блоки</div>
+            <div class="arch__node arch__node--accent">Калькулятор</div>
+            <div class="arch__node arch__node--accent">Кнопка «Записаться»</div>
+            <div class="arch__node">Форма заявки</div>
+          </div>
+          <div class="arch__arrow" aria-hidden="true">→</div>
+          <div class="arch__col">
+            <span class="arch__label">Сервисы</span>
+            <div class="arch__node arch__node--accent">Yclients / Dikidi: окна и записи</div>
+            <div class="arch__node">Telegram / e-mail / CRM</div>
+            <div class="arch__node">Яндекс.Метрика и цели</div>
+            <div class="arch__node">Яндекс.Карты и отзывы</div>
+          </div>
+        </div>
+
+        <h3>Что в демо, а что – в реальном проекте</h3>
+        <ul class="study-list">
+          <li><strong>Онлайн-запись.</strong> Здесь – учебная форма с шагами. В реальном проекте подключается виджет Yclients или Dikidi: он показывает свободные окна и сам записывает клиента.</li>
+          <li><strong>Калькулятор.</strong> Тот же принцип: класс авто + услуги → диапазон. В Tilda собирается на Zero Block с небольшим скриптом или готовым сервисом калькуляторов.</li>
+          <li><strong>Цены в одном месте.</strong> Карточки услуг, калькулятор и запись читают одни и те же значения. Здесь их можно менять во вкладке «Цены (демо)» – и всё обновляется сразу.</li>
+          <li><strong>Фото работ.</strong> В реальном проекте – настоящие фото «до/после» с одного ракурса, сжатые в WebP. В демо – стоковые фото Pexels и учебный слайдер.</li>
+          <li><strong>Заявки.</strong> В реальном проекте форма отправляет данные на почту, в Telegram и CRM, подключены согласие по 152-ФЗ и цели Метрики. В демо ничего не отправляется.</li>
+          <li><strong>Саморедактирование.</strong> Клиент меняет цены и услуги в админке Tilda или в сервисе записи, без кода; после сдачи получает короткую инструкцию.</li>
+        </ul>
+
+        <h3>Почему цены лучше хранить в одном месте</h3>
+        <p class="drawer-note">Если цена написана отдельно на карточке услуги, в калькуляторе и в Yclients, рано или поздно они разойдутся. В прототипе все три места берут значения из одного объекта. Нажмите «Цены (демо)», измените, например, полировку – и посмотрите, где она поменялась.</p>
+        <button class="btn btn--primary btn--block" type="button" data-goto-tab="prices">Открыть редактор цен</button>
+      </section>
+
+      <section class="tab-panel" id="panelPrices" role="tabpanel" aria-labelledby="tabPrices" data-panel="prices" hidden>
+        <h3>Базовые цены для седана</h3>
+        <p class="drawer-note">Это имитация админки. В реальном проекте цены меняет сотрудник студии в Tilda или в сервисе записи. Здесь изменения сохраняются только в вашем браузере (localStorage) и сразу видны в карточках услуг, калькуляторе и форме записи.</p>
+
+        <div class="price-editor">
+          <label class="price-row">
+            <span>Детейлинг-мойка<small>базовая цена, седан</small></span>
+            <span class="price-input"><input type="number" data-price-input="wash" min="0" max="1000000" step="100" inputmode="numeric" aria-label="Базовая цена детейлинг-мойки"> <i>₽</i></span>
+          </label>
+          <label class="price-row">
+            <span>Химчистка салона<small>базовая цена, седан</small></span>
+            <span class="price-input"><input type="number" data-price-input="interior" min="0" max="1000000" step="100" inputmode="numeric" aria-label="Базовая цена химчистки салона"> <i>₽</i></span>
+          </label>
+          <label class="price-row">
+            <span>Полировка кузова<small>базовая цена, седан</small></span>
+            <span class="price-input"><input type="number" data-price-input="polish" min="0" max="1000000" step="100" inputmode="numeric" aria-label="Базовая цена полировки кузова"> <i>₽</i></span>
+          </label>
+          <label class="price-row">
+            <span>Керамическое покрытие<small>базовая цена, седан</small></span>
+            <span class="price-input"><input type="number" data-price-input="ceramic" min="0" max="1000000" step="100" inputmode="numeric" aria-label="Базовая цена керамического покрытия"> <i>₽</i></span>
+          </label>
+        </div>
+
+        <div class="price-editor__foot">
+          <button class="btn btn--ghost btn--sm" type="button" id="pricesReset">Сбросить к примеру</button>
+          <span class="price-editor__status" id="pricesStatus" role="status" aria-live="polite"></span>
+        </div>
+
+        <h3>Коэффициенты классов</h3>
+        <table class="coeff-table">
+          <tbody>
+            <tr><td>Седан / хэтчбек</td><td><strong>× 1,0</strong></td></tr>
+            <tr><td>Кроссовер / SUV</td><td><strong>× 1,2</strong></td></tr>
+            <tr><td>Минивэн / внедорожник</td><td><strong>× 1,35</strong></td></tr>
+          </tbody>
+        </table>
+        <p class="drawer-note">Формула: базовая цена × коэффициент класса. Диапазон «от … до …» – это расчёт плюс запас 10% на состояние автомобиля.</p>
+      </section>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
